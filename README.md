@@ -195,21 +195,6 @@ The installation instructions and hosted demo links for all three projects are i
 - **Scaling laws for interpretability** — study how BDH's sparsity changes on larger grids or more complex cellular automata (Lenia, continuous GoL).
 - **Automated circuit discovery** — replace manual neuron hunting with gradient-based attribution, ACDC-style discovery, or causal scrubbing.
 
----
-
-## Team & Contributions
-
-This suite was developed by the **BDH Research Group**.
-
-| Member | Contribution Area |
-|:---|:---|
-| **Aarsh Verma** | Website ideation, backend architecture and implementation |
-| **Anay Gupta** | Medical Assistant chatbot development and integration |
-| **Ajay Meena** | Game of Life analysis, core project ideation |
-| **Abhijit Shankar, Hadekar Ankit Kishor, Prince Kumar** | Frontend ideation, UI architecture planning |
-| **Manas Mistry, Gowtham Sai Reddy** | UI/UX design, user experience optimization |
-
----
 
 ## References
 
