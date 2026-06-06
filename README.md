@@ -188,7 +188,7 @@ The installation instructions and hosted demo links for all three projects are i
 - **Comparative mode** — side-by-side BDH vs. Transformer visualization on identical prompts.
 - **Training-time visualization** — show how weights and $\sigma$ evolve during training, not just inference.
 - **WebGPU rendering** — move heatmap rendering to WebGPU for full-resolution large-matrix visualization.
-
+   
 **Game of Life & Interpretability:**
 - **Larger grids** — extend the mechanistic analysis to 16×16 and 32×32 grids to test whether the clean circuit structure holds at scale.
 - **Cross-architecture comparison** — train a standard Transformer (with SAE extraction) on the same task for a rigorous head-to-head interpretability benchmark.
