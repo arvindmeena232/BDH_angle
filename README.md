@@ -1,6 +1,6 @@
 <div align="center">
 
-# BDH NEXUS: The Comprehensive BDH Suite
+# BDH Angle: The Comprehensive BDH Suite
 
 ### A Multi-Disciplinary Exploration of the Baby Dragon Hatchling (BDH) Neural Architecture
 
@@ -43,7 +43,7 @@ This suite answers three fundamental questions:
 ## Repository Structure
 
 ```
-bdh-nexus/
+bdh-angle/
 ├── README.md
 ├── LICENSE
 ├── BDH_Explainer/
